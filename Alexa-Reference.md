@@ -1,0 +1,3 @@
+### Correlation Tokens
+
+Opaque token that identifies the message exchange. If you receive a directive from Alexa that includes a correlation token, include the same correlation token in your response message. When you send a response asynchronously to the [Alexa event gateway](https://developer.amazon.com/en-US/docs/alexa/smarthome/send-events-to-the-alexa-event-gateway.html), you also include the correlation token that you received from Alexa. If you send an event that isn't in response to a request from Alexa, don't include the correlation token. For example, you don't include a correlationToken when you send an Alexa.ChangeReport event.
